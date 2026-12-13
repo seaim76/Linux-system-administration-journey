@@ -12,4 +12,4 @@ This section contains lecture PDFs covering Unix history, Linux fundamentals and
 | 06 | `Module l.pdf` | Course module materials |
 
 **File Format:** PDF  
-**Purpose:** University lecture materials and theoretical study references.
+
