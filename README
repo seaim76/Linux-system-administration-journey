@@ -1,255 +1,364 @@
-# Linux & System Administration — Technical Learning Portfolio
+\<div align="center">
 
-**Focus Areas:** Linux Administration · Networking · Bash Scripting · IT Infrastructure · Automation · System Security
+# Linux & System Administration
 
-**Learning Status:** Active
+### Technical Learning & Practical Engineering Portfolio
 
----
+**LINUX ADMINISTRATION · NETWORKING · AUTOMATION · IT INFRASTRUCTURE**
 
-## 1. Overview
+\<br>
 
-This workspace serves as a central knowledge base and practical portfolio documenting my development in Linux system administration and IT infrastructure.
+\<img src="[https://img.shields.io/badge/OS-Linux-3776AB?style=flat-square&logo=linux&logoColor=white](https://img.shields.io/badge/OS-Linux-3776AB?style=flat-square\&logo=linux\&logoColor=white)" alt="Linux">
+\<img src="[https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white](https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square\&logo=gnubash\&logoColor=white)" alt="Bash">
+\<img src="[https://img.shields.io/badge/Networking-TCP%2FIP-2563EB?style=flat-square](https://img.shields.io/badge/Networking-TCP%2FIP-2563EB?style=flat-square)" alt="Networking">
+\<img src="[https://img.shields.io/badge/Automation-Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white](https://img.shields.io/badge/Automation-Ansible-EE0000?style=flat-square\&logo=ansible\&logoColor=white)" alt="Ansible">
+\<img src="[https://img.shields.io/badge/Containers-Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Containers-Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker">
+\<img src="[https://img.shields.io/badge/Status-Actively%20Learning-16A34A?style=flat-square](https://img.shields.io/badge/Status-Actively%20Learning-16A34A?style=flat-square)" alt="Learning">
 
-It contains technical notes, command references, practical exercises, laboratory investigations, troubleshooting records, automation scripts and independent projects.
+\<br>\<br>
 
-The primary objective is to develop practical system administration capabilities through structured learning, hands-on implementation and technical problem-solving.
+*A practical collection of Linux commands, technical documentation, laboratory exercises, automation scripts and system administration projects.*
 
-This is an evolving technical portfolio. Each documented topic should reflect practical work, verified results and a clear understanding of the underlying concepts.
-
-## 2. Technical Learning Domains
-
-### 2.1 Linux Fundamentals
-
-- Linux architecture and operating system fundamentals
-- Linux distributions and package ecosystems
-- Virtual machine installation and configuration
-- Terminal, shell and command-line fundamentals
-- Root and standard user accounts
-- Linux boot process fundamentals
-
-### 2.2 Command-Line Administration
-
-- Essential Linux commands and utilities
-- Command syntax, arguments and options
-- Absolute and relative paths
-- Wildcards and pattern matching
-- Pipes and input/output redirection
-- Environment variables and shell history
-- Command-line text processing
-
-### 2.3 Filesystem & File Management
-
-- Linux filesystem hierarchy
-- File and directory operations
-- Symbolic links and hard links
-- File searching and text processing
-- File compression and archiving
-- Backup and restoration
-- Text editors: vi and Vim
-
-### 2.4 User & Access Management
-
-- User and group administration
-- File ownership and permissions
-- Symbolic and numeric permission modes
-- `chmod` and `chown`
-- Access Control Lists (ACLs)
-- SUID and SGID permissions
-- Password policies
-- Sudo configuration and administration
-
-### 2.5 Linux System Administration
-
-- Process management and monitoring
-- Process priorities and signals
-- systemd and service administration
-- Cron and scheduled tasks
-- System logs and journalctl
-- System resource monitoring
-- Routine maintenance
-- Service management and recovery
-
-### 2.6 Bash Scripting & Automation
-
-- Shell fundamentals and script structure
-- Variables and user input
-- Conditional statements
-- Loops and case statements
-- Functions and exit codes
-- Environment variables and aliases
-- Error handling
-- Administrative automation scripts
-
-### 2.7 Networking & Linux Services
-
-- TCP/IP fundamentals
-- Network configuration and diagnostics
-- IP addressing and subnetting
-- DNS and time synchronisation
-- SSH and remote administration
-- File transfer and synchronisation
-- HTTP and HTTPS
-- Firewall fundamentals
-- Network connectivity troubleshooting
-
-### 2.8 Package Management
-
-- Software installation and removal
-- RPM package management
-- YUM and repository configuration
-- Package dependencies
-- Software updates and patch management
-- Package verification and troubleshooting
-
-### 2.9 Storage & Filesystem Administration
-
-- Disk and partition management
-- Linux filesystem types
-- Mounting and unmounting filesystems
-- Logical Volume Management (LVM)
-- Swap configuration
-- RAID fundamentals
-- Filesystem checks and maintenance
-- Network File System (NFS)
-- Samba file sharing
-
-### 2.10 Containers & Infrastructure Automation
-
-- Docker fundamentals
-- Podman fundamentals
-- Ansible fundamentals
-- Configuration management
-- Basic infrastructure automation
-- Service deployment and management
-
-### 2.11 System Troubleshooting & Security
-
-- Permission and access-related problems
-- Process and service failures
-- Network connectivity issues
-- Storage and filesystem problems
-- System performance investigation
-- Log analysis
-- Linux security fundamentals
-- System hardening and access control
+\</div>
 
 ---
 
-## 3. Tools & Technologies
+## Navigation
 
-| Technical Category | Tools & Technologies |
-|---|---|
-| Operating Systems | Linux, Ubuntu, CentOS Stream |
-| Shell & Scripting | Bash, Python |
-| Networking | TCP/IP, SSH |
-| System Administration | systemd, journalctl |
-| Storage Management | LVM, Linux filesystems |
-| Package Management | RPM, YUM |
-| Version Control | Git, GitHub |
-| Automation | Ansible |
-| Containers | Docker, Podman |
+\<p align="center">
+&#x20; \<a href="#overview">Overview\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="#learning-domains">Learning Domains\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="#tools--technologies">Technologies\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="#practical-projects">Projects\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="#repository-structure">Repository\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="#documentation-standards">Documentation\</a>
+\</p>
+
+---
+
+## 01. Overview
+
+This repository documents my continuous development in **Linux System Administration, Networking, Bash Scripting, Automation and IT Infrastructure** through structured learning and practical implementation.
+
+It serves as a central technical portfolio containing:
+
+- Linux command references and practical examples.
+- Technical notes and configuration documentation.
+- Hands-on exercises and laboratory investigations.
+- Bash scripts and administrative automation.
+- System and network troubleshooting records.
+- Security experiments and system administration tasks.
+- Independent technical projects and implementations.
+
+The primary focus is developing practical engineering capabilities by working directly with Linux systems, understanding administrative operations, investigating technical problems and implementing solutions.
+
+**Learning approach:** Understand → Implement → Test → Troubleshoot → Document.
+
+---
+
+## 02. Technical Learning Domains
+
+The following domains represent the technical areas covered by this learning portfolio.
+
+\<details>
+\<summary>\<strong>01 — Linux Fundamentals\</strong>\</summary>
+
+- Linux architecture and operating system fundamentals.
+- Linux distributions and package ecosystems.
+- Virtual machine installation and configuration.
+- Terminal, shell and command-line operations.
+- Root and standard user accounts.
+- Linux boot process fundamentals.
+
+\</details>
+
+\<details>
+\<summary>\<strong>02 — Command-Line Administration\</strong>\</summary>
+
+- Essential Linux commands and utilities.
+- Command syntax, arguments and options.
+- Absolute and relative paths.
+- Wildcards and pattern matching.
+- Pipes and input/output redirection.
+- Environment variables and shell history.
+- Command-line text processing.
+
+\</details>
+
+\<details>
+\<summary>\<strong>03 — Filesystem & File Management\</strong>\</summary>
+
+- Linux filesystem hierarchy.
+- File and directory operations.
+- Symbolic and hard links.
+- File searching and text processing.
+- Archives and compression.
+- Backup and restoration.
+- vi and Vim text editors.
+
+\</details>
+
+\<details> \<summary>\<strong>04 — Users, Groups & Permissions\</strong>\</summary>
+
+- User and group administration.
+- File ownership and permissions.
+- Symbolic and numeric permission modes.
+- `chmod` and `chown`.
+- Access Control Lists (ACLs).
+- SUID and SGID permissions.
+- Password policies.
+- Sudo administration.
+
+\</details>
+
+\<details> \<summary>\<strong>05 — Linux System Administration\</strong>\</summary>
+
+- Process management and monitoring.
+- Process priorities and signals.
+- systemd and service administration.
+- Cron and scheduled tasks.
+- System logs and journalctl.
+- System resource monitoring.
+- Routine system maintenance.
+- Service troubleshooting and recovery.
+
+\</details>
+
+\<details>
+\<summary>\<strong>06 — Bash Scripting & Automation\</strong>\</summary>
+
+- Shell fundamentals and script structure.
+- Variables and user input.
+- Conditional statements.
+- Loops and case statements.
+- Functions and exit codes.
+- Environment variables and aliases.
+- Error handling.
+- Administrative automation scripts.
+
+\</details>
+
+\<details>
+\<summary>\<strong>07 — Networking & Linux Services\</strong>\</summary>
+
+- TCP/IP fundamentals.
+- Network configuration and diagnostics.
+- IP addressing and subnetting.
+- DNS and time synchronisation.
+- SSH and remote administration.
+- File transfer and synchronisation.
+- HTTP and HTTPS.
+- Firewall fundamentals.
+- Network connectivity troubleshooting.
+
+\</details>
+
+\<details>
+\<summary>\<strong>08 — Package Management\</strong>\</summary>
+
+- Software installation and removal.
+- RPM package management.
+- YUM and repository configuration.
+- Package dependencies.
+- Software updates and patch management.
+- Package verification and troubleshooting.
+
+\</details>
+
+\<details>
+\<summary>\<strong>09 — Storage & Filesystem Administration\</strong>\</summary>
+
+- Disk and partition management.
+- Linux filesystem types.
+- Mounting and unmounting filesystems.
+- Logical Volume Management (LVM).
+- Swap configuration.
+- RAID fundamentals.
+- Filesystem checks and maintenance.
+- Network File System (NFS).
+- Samba file sharing.
+
+\</details>
+
+\<details>
+\<summary>\<strong>10 — Containers & Infrastructure Automation\</strong>\</summary>
+
+- Docker fundamentals.
+- Podman fundamentals.
+- Ansible fundamentals.
+- Configuration management.
+- Infrastructure automation.
+- Service deployment and management.
+
+\</details>
+
+\<details>
+\<summary>\<strong>11 — Troubleshooting & Linux Security\</strong>\</summary>
+
+- Permission and access-related problems.
+- Process and service failures.
+- Network connectivity issues.
+- Storage and filesystem problems.
+- System performance investigation.
+- Log analysis.
+- Linux security fundamentals.
+- System hardening and access control.
+
+\</details>
+
+---
+
+## 03. Tools & Technologies
+
+| Category                 | Technologies                 |
+| :----------------------- | :--------------------------- |
+| Operating Systems        | Linux, Ubuntu, CentOS Stream |
+| Shell & Scripting        | Bash, Python                 |
+| Networking               | TCP/IP, SSH                  |
+| System Administration    | systemd, journalctl          |
+| Storage Management       | LVM, Linux filesystems       |
+| Package Management       | RPM, YUM                     |
+| Version Control          | Git, GitHub                  |
+| Configuration Management | Ansible                      |
+| Containerisation         | Docker, Podman               |
 
 *Technologies are documented as they are introduced, practised and progressively understood.*
 
 ---
 
-## 4. Practical Learning & Documentation Methodology
+## 04. Practical Learning Methodology
 
-Each topic should be supported by practical implementation rather than theoretical notes alone.
+Each technical topic is approached through practical implementation rather than theoretical study alone.
 
-The following process provides a consistent approach to learning and documenting technical skills.
+| Stage | Activity                                          |
+| :---: | :------------------------------------------------ |
+|   01  | Understand the concept and its purpose.           |
+|   02  | Study command syntax, options and configurations. |
+|   03  | Execute commands in a Linux environment.          |
+|   04  | Complete practical exercises and experiments.     |
+|   05  | Verify results and examine system behaviour.      |
+|   06  | Investigate errors and troubleshoot problems.     |
+|   07  | Document commands, observations and solutions.    |
+|   08  | Commit completed work to GitHub.                  |
 
-**01. Conceptual Understanding**
+### Practical Documentation Checklist
 
-Understand the purpose, underlying principles and practical applications of the technology or command.
-
-**02. Command & Syntax Analysis**
-
-Study command syntax, available options, arguments, permissions and relevant configuration.
-
-**03. Practical Implementation**
-
-Execute commands and configure systems within a controlled Linux environment.
-
-**04. Testing & Verification**
-
-Examine command output, verify expected behaviour and compare results.
-
-**05. Troubleshooting**
-
-Investigate errors, identify root causes and document corrective actions.
-
-**06. Technical Documentation**
-
-Record explanations, tested commands, configuration examples, outputs and important findings.
-
-**07. Version Control**
-
-Commit completed documentation, scripts and project files to the GitHub repository.
-
-### Practical Exercise Completion Criteria
-
-- [ ] Concept understood.
-- [ ] Commands and syntax reviewed.
-- [ ] Practical implementation completed.
-- [ ] Results verified.
-- [ ] Errors and solutions documented.
-- [ ] Independent practice completed.
-- [ ] GitHub documentation updated.
+- [ ] Understand the technical concept.
+- [ ] Review commands and syntax.
+- [ ] Complete practical implementation.
+- [ ] Verify actual results.
+- [ ] Investigate errors and solutions.
+- [ ] Document important observations.
+- [ ] Save relevant scripts and evidence.
+- [ ] Commit completed work to GitHub.
 
 ---
 
-## 5. Practical Projects & Implementation
+## 05. Practical Projects
 
-The following projects will provide practical evidence of developing system administration capabilities.
+The following projects represent planned practical implementations for developing system administration and infrastructure skills.
 
-| Project | Technical Focus | Status |
-|---|---|---|
-| Linux User Management | Users, groups and permissions | Planned |
-| Automated Backup System | Bash, scheduling and backup management | Planned |
-| Linux System Monitoring | Processes, resources and monitoring | Planned |
-| Bash Administration Toolkit | Shell scripting and automation | Planned |
-| Secure SSH Configuration | Remote administration and security | Planned |
-| Linux Server Configuration | Services and system administration | Planned |
-| Network Troubleshooting Lab | TCP/IP and network diagnostics | Planned |
-| Storage Management Lab | Partitions, LVM and filesystems | Planned |
-| Infrastructure Automation | Ansible and configuration management | Planned |
+| Project                     | Technical Focus                      |  Status |
+| :-------------------------- | :----------------------------------- | :-----: |
+| Linux User Management       | Users, groups and permissions        | Planned |
+| Automated Backup System     | Bash and backup automation           | Planned |
+| Linux System Monitoring     | Processes and resource monitoring    | Planned |
+| Bash Administration Toolkit | Shell scripting and automation       | Planned |
+| Secure SSH Configuration    | Remote administration and security   | Planned |
+| Linux Server Configuration  | Services and system administration   | Planned |
+| Network Troubleshooting Lab | TCP/IP and network diagnostics       | Planned |
+| Storage Management Lab      | Partitions, LVM and filesystems      | Planned |
+| Infrastructure Automation   | Ansible and configuration management | Planned |
 
-Projects will be marked as completed only after practical implementation and verification.
-
----
-
-## 6. Technical Documentation Structure
-
-All learning materials and practical work will be organised into dedicated sections.
-
-| Documentation Area | Content |
-|---|---|
-| Linux Command Reference | Command syntax, options, explanations and examples |
-| Technical Notes | Concepts, configurations and technical explanations |
-| Practical Laboratories | Exercise instructions, implementation and results |
-| Filesystem Administration | File operations and filesystem management |
-| User & Access Management | Users, groups, ownership and permissions |
-| System Administration | Processes, services, logs and scheduling |
-| Bash Scripting | Scripts, automation and execution results |
-| Networking | Network commands, configurations and diagnostics |
-| Package Management | Software installation and repository management |
-| Storage Administration | Partitions, LVM and filesystem operations |
-| Troubleshooting Records | Symptoms, investigation, root causes and solutions |
-| Technical Projects | Complete practical implementations |
+Projects will be marked as completed only after practical implementation, testing and documentation.
 
 ---
 
-## 7. Professional Development Objectives
+## 06. Repository Structure
 
-The long-term objective is to develop the practical competencies required for Linux administration, junior system administration and IT infrastructure roles.
+The repository is organised into dedicated directories to keep technical documentation, exercises, scripts and projects accessible.
+
+```text
+linux-practice-and-system-administration/
+│
+├── README.md
+│
+├── commands/
+│   ├── basic-commands.md
+│   ├── filesystem-commands.md
+│   └── networking-commands.md
+│
+├── course-notes/
+│   ├── linux-fundamentals/
+│   ├── system-administration/
+│   └── networking/
+│
+├── labs/
+│   ├── linux-fundamentals/
+│   ├── filesystem-management/
+│   ├── users-permissions/
+│   └── networking/
+│
+├── filesystem-management/
+│
+├── users-permissions/
+│
+├── system-administration/
+│
+├── bash-scripting/
+│
+├── networking/
+│
+├── package-management/
+│
+├── storage-management/
+│
+├── troubleshooting/
+│
+├── projects/
+│   ├── user-management/
+│   ├── automated-backup/
+│   ├── system-monitoring/
+│   └── infrastructure-automation/
+│
+└── screenshots/
+```
+
+*Directories and example files will be added progressively as practical work is completed.*
+
+---
+
+## 07. Documentation Standards
+
+To maintain consistency and technical quality, practical documentation should contain the following information whenever relevant:
+
+| Documentation Element | Description                                  |
+| :-------------------- | :------------------------------------------- |
+| Purpose               | What the command, tool or configuration does |
+| Syntax                | Command structure and important options      |
+| Explanation           | Technical concepts and behaviour             |
+| Implementation        | Commands and practical steps                 |
+| Output                | Actual terminal output or screenshots        |
+| Verification          | How the result was tested                    |
+| Troubleshooting       | Errors, causes and solutions                 |
+| Observations          | Important technical findings                 |
+
+All commands, scripts and configuration examples should be tested where practical. Unverified information should be clearly identified.
+
+Sensitive credentials, passwords, private keys, API tokens and confidential system information must never be committed to a public repository.
+
+---
+
+## 08. Professional Development Objective
+
+The objective of this portfolio is to develop and demonstrate practical competencies relevant to Linux administration, junior system administration and IT infrastructure roles.
 
 Key capability areas include:
 
 - Linux command-line proficiency.
 - Linux server installation and administration.
 - User, group and permission management.
-- Service and process administration.
+- Process and service administration.
 - Storage and filesystem management.
 - Network configuration and troubleshooting.
 - Bash scripting and administrative automation.
@@ -257,28 +366,14 @@ Key capability areas include:
 - Infrastructure automation and configuration management.
 - Technical investigation and problem resolution.
 
-## 8. Portfolio & Evidence Standards
-
-Technical documentation should demonstrate actual understanding and implementation.
-
-Each practical contribution should include relevant evidence:
-
-- Technical explanation of the subject.
-- Commands or configuration used.
-- Practical implementation steps.
-- Actual terminal output or screenshots, where useful.
-- Verification results.
-- Errors encountered and their solutions.
-- Key technical observations.
-
-Personal credentials, private keys, passwords, access tokens and confidential system information must never be included in public documentation.
+This repository will evolve alongside my practical experience, serving as a record of technical learning, verified implementations, troubleshooting investigations and completed projects.
 
 ---
 
-## Guiding Principle
+\<div align="center">
 
-**Develop technical competence through implementation, verification and documentation.**
+### LEARN · IMPLEMENT · VERIFY · DOCUMENT
 
-The purpose of this portfolio is not simply to record what I have studied, but to demonstrate what I understand, what I can implement and how I solve technical problems.
+**Building practical Linux and IT infrastructure skills through engineering practice.**
 
-*Linux Administration · Practical Engineering · Continuous Technical Development*
+\</div>
