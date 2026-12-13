@@ -1,0 +1,59 @@
+1. pwd — Print Working Directory
+Purpose: Displays the current working directory.
+
+Syntax:
+pwd
+Example:
+pwd
+Expected output:
+/home/user
+What I learned:
+
+The pwd command helps identify my current location in the Linux filesystem.
+
+2. ls — List Directory Contents
+Purpose: Displays files and directories.
+
+Commands:
+ls
+ls -l
+ls -la
+ls -lh
+What I learned:
+- ls — Lists directory contents.
+- ls -l — Displays detailed information.
+- ls -la — Includes hidden files.
+- ls -lh — Displays file sizes in human-readable format.
+
+3. cd — Change Directory
+Examples:
+cd /home
+cd ..
+cd ~
+cd /
+What I learned:
+
+The cd command allows me to navigate between directories.
+
+4. mkdir — Create Directories
+mkdir practice
+mkdir -p projects/linux/scripts
+What I learned:
+
+mkdir creates directories. The -p option creates missing parent directories when needed.
+
+5. touch — Create Empty Files
+touch notes.txt
+What I learned:
+
+The touch command creates an empty file if it does not exist.
+
+Practical Exercise
+Create a directory named linux-practice, enter it, create three text files and list their details.
+
+My commands:
+mkdir linux-practice
+cd linux-practice
+touch notes.txt commands.txt exercises.txt
+ls -lah
+Result: Document the actual output from my Linux terminal.
