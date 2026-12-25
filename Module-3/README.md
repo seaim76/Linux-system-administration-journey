@@ -44,6 +44,9 @@ Linux organizes everything into a single hierarchical tree starting from the roo
 
 ### Key Directories
 
+<img width="1102" height="528" alt="image" src="https://github.com/user-attachments/assets/f5319eaa-fd84-4bdd-b1bf-b8ec9feef77b" />
+
+
 | Directory | Purpose |
 | --- | --- |
 | `/` | Root directory — the top of the entire file system hierarchy. |
